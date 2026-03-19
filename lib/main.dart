@@ -20,16 +20,15 @@ class MainApp extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                const SizedBox(height: 140),
+                const SizedBox(height: 2),
                 Expanded(
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Container(
-                        width: 250,
-                        height: 250,
+                        width: 100,
+                        height: 100,
                         decoration: BoxDecoration(
-                          color: Colors.black,
                           borderRadius: BorderRadius.circular(24),
                         ),
                         child: Center(
@@ -40,20 +39,19 @@ class MainApp extends StatelessWidget {
                               crossAxisAlignment: CrossAxisAlignment.center,
                               children: [
                                 Column(
-                                  mainAxisAlignment:
-                                      MainAxisAlignment.spaceBetween,
                                   children: [
                                     Container(
-                                      width: 60,
-                                      height: 60,
+                                      width: 42,
+                                      height: 42,
                                       decoration: BoxDecoration(
                                         color: Colors.deepPurple,
                                         shape: BoxShape.circle,
                                       ),
                                     ),
+                                    const SizedBox(height: 8),
                                     Container(
-                                      width: 28,
-                                      height: 28,
+                                      width: 40,
+                                      height: 40,
                                       decoration: BoxDecoration(
                                         color: Colors.deepPurple,
                                         borderRadius: BorderRadius.only(
@@ -63,12 +61,12 @@ class MainApp extends StatelessWidget {
                                     ),
                                   ],
                                 ),
-                                const SizedBox(width: 8),
+                                const SizedBox(width: 5),
                                 Expanded(
                                   child: Container(
                                     height: 200,
                                     decoration: BoxDecoration(
-                                      color: Colors.white,
+                                      color: Colors.deepPurple,
                                       borderRadius: BorderRadius.only(
                                         topRight: Radius.circular(72),
                                         bottomLeft: Radius.circular(72),
@@ -105,7 +103,6 @@ class MainApp extends StatelessWidget {
 
                       const SizedBox(height: 52),
 
-                      // botões
                       SizedBox(
                         width: double.infinity,
                         child: ElevatedButton(
